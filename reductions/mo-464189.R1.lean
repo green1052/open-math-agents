@@ -32,6 +32,7 @@ def H1 : Prop := ∀ t : ℝ, 0 < t → ∀ z w : ZerosAt t, z = w
 imaginary part is simple. -/
 def H2 : Prop := ∀ t : ℝ, 0 < t → ∀ z : ZerosAt t, deriv riemannZeta z.val ≠ 0
 
+
 theorem main : H1 → H2 → type_of% @OMA.S_mo_464189.main := by
   intro h1 h2 t ht
   exact ⟨h1 t ht, h2 t ht⟩
